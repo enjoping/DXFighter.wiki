@@ -14,6 +14,20 @@ Every type of entity needs different attributes but there are several common ele
 | Object visibility | 0 | 0 => object is visible, 1 => object is hidden |
 
 ##ARC
+An arc is a kind of circle which is only drawn from one specific angle to another.
+
+    $dxf->addEntity(new \DXFighter\lib\Arc(
+        array(20, 0, 0),    //Center point
+        4,                  //Radius
+        0,                  //Starting angle
+        100,                //End angle
+        0,                  //Thickness, default = 0
+        array(0, 0, 1),     //Extrusion direction, default = array(0, 0, 1)
+    ));
+
+This code will generate something like 
+![ARC](images/arc.png) 
+
 
 ##CIRCLE
 
