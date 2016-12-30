@@ -1,3 +1,3 @@
 Welcome to the DXFighter wiki!
 
-Here you find a guide to get started with DXFighter and detailed information how it can be used.
+Here you find a guide for [[GettingStarted]] with DXFighter and a detailed [[Documentation]] to show all the possibilities it provides.
